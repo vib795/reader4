@@ -1,0 +1,21 @@
+[project]
+name = "reader3"
+version = "0.2.0"
+description = "AI-Enhanced EPUB/PDF Reader"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "beautifulsoup4>=4.14.2",
+    "ebooklib>=0.20",
+    "fastapi>=0.121.2",
+    "jinja2>=3.1.6",
+    "uvicorn>=0.38.0",
+    "mammoth>=1.8.0",
+    "pymupdf>=1.25.0",
+    "python-dotenv>=1.0.1",
+    "openai>=1.12.0",
+    "anthropic>=0.18.0",
+    "google-generativeai>=0.4.0",
+    "sentence-transformers>=2.5.0",
+    "numpy>=1.26.0"
+]
